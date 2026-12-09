@@ -180,5 +180,3 @@ Add your screenshots here, for example:
 Shreya
 
 ---
-
-Add a license of your choice (for example MIT) before you publish the repository.
